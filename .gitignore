@@ -1,0 +1,15 @@
+# Entorno
+venv/
+__pycache__/
+*.pyc
+
+# Binarios de ffmpeg (descargar aparte — ver README)
+ffmpeg.exe
+ffprobe.exe
+
+# Media y resultados
+output/
+*.mp4
+*.wav
+*.mkv
+temp_audio.*

@@ -1,0 +1,5 @@
+colorama
+ollama
+torch
+faster-whisper
+pydub

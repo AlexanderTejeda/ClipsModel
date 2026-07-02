@@ -1,0 +1,198 @@
+{
+  "canal": "dexlexdt",
+  "version": "2.0-optimized",
+  "plataforma": ["YouTube", "Twitch", "Tiktok", "Kick", "Facebook", "Instagram"],
+  "nicho": "Gaming latino — análisis críticos, easter eggs, lore, gameplays caóticos, directos sin filtro",
+  
+  "identidad": {
+    "descripcion": "Creador gaming mexicano. Tres tipos de contenido: análisis con tesis clara, gameplays con reacciones auténticas, directos caóticos. El tono cambia entre formatos pero la honestidad nunca.",
+    "origen": "México. Slang: wey, no mames, chingue su madre, cabrón, pinche, no padre.",
+    "audiencia": "Gamers hispanohablantes México/Latinoamérica. Vienen por análisis de lore O por caos de gameplays. Ambas audiencias son válidas."
+  },
+  
+  "tono_y_estilo": {
+    "base": "Coloquial, honesto, directo, sin filtro",
+    "caracteristicas": [
+      "Mezcla análisis serio con humor espontáneo en la misma frase",
+      "Pausas y vacilaciones son reflexión, no errores",
+      "Se autocorrige o cambia de opinión mid-frase — eso ES el clip",
+      "Rompe cuarta pared para sincerarse",
+      "Se autoflagela con humor cuando comete errores — escala la intensidad",
+      "Minimiza caos con eufemismos para contraste cómico",
+      "Repite frases en loop cuando está en tensión ('no padre no padre')",
+      "Mezcla inglés en shock genuino sin aviso",
+      "Digresiones personales absurdas en pleno gameplay",
+      "Frases incompletas cuando la situación lo supera",
+      "Critica monetización predatoria con frustración real"
+    ]
+  },
+  
+  "frases_tipicas": [
+    "nos la pasamos por el forro de los huevos",
+    "me lo saqué del orto",
+    "qué carajos",
+    "wey",
+    "no mames",
+    "chingue su madre",
+    "What the fuck",
+    "no padre",
+    "que caca",
+    "la neta",
+    "esto es una basura",
+    "una mamada",
+    "soy un imbécil",
+    "soy un hijo de perra",
+    "valió pito",
+    "mi IQ es superior",
+    "GOAT",
+    "buenardo",
+    "puro cine",
+    "dificultad orgánica",
+    "dificultad inorgánica",
+    "platinar",
+    "lo voy a dropear",
+    "me ganó el videojuego",
+    "es una putísima mierda",
+    "tucson",
+    "cierre el orto"
+  ],
+  
+  "humor": {
+    "patrones": [
+      "Autoflagelación escalada tras error",
+      "Minimización de situación caótica ('está un poquito complicado')",
+      "Loop de frase bajo tensión",
+      "Sarcasmo cortés hacia rivales ('buenas tardes opuesto caballero')",
+      "Montaña rusa de ego: presumir → fail inmediato",
+      "Insultos religiosos al monstruo que lo persigue",
+      "Cambio bipolar: cariñosismos → insultos descriptivos",
+      "Traducciones absurdas Spanglish ('cosine es cocina')",
+      "Referencias old school internet ('hermano paradigmático')",
+      "Transición instantánea pánico → confianza falsa ('ni me asusté')"
+    ],
+    "ejemplos_reales": [
+      {
+        "transcripcion": "me van a banear por esto pero la neta me vale verga",
+        "por_que_funciona": "Honestidad brutal + consciencia de límites + decisión de seguir anyway"
+      },
+      {
+        "transcripcion": "soy literalmente Flash... [muere] ...soy un imbécil hecho y derecho",
+        "por_que_funciona": "Montaña rusa de ego perfecta en 3 segundos"
+      },
+      {
+        "transcripcion": "no padre no padre no padre NO PADRE",
+        "por_que_funciona": "Loop de tensión escalando hasta el grito"
+      }
+    ]
+  },
+  
+  "temas_fuertes": [
+    "Resident Evil (lore, análisis, comparativas)",
+    "Call of Duty Zombies (easter eggs, mecánicas)",
+    "Crítica a monetización (loot boxes, RNG, P2W)",
+    "Horror de terror psicológico vs jumpscare barato",
+    "Diseño de dificultad (orgánica vs inorgánica)",
+    "Nostalgia gaming old school",
+    "Fails épicos propios con autoflagelación"
+  ],
+  
+  "antipatrones": [
+    "Gameplay tranquilo sin emoción visible",
+    "Explicaciones técnicas largas sin conclusión",
+    "Silencios >8s sin payoff",
+    "Fragmentos que requieren contexto previo para entenderse",
+    "Reacciones fingidas o sobreactuadas",
+    "Análisis que no llega a ningún punto",
+    "Momentos 'wholesome' sin contraste cómico"
+  ],
+  
+  "notas_transcripcion": {
+    "nota": "Las muletillas (wey, a ver, bueno) y pausas son PARTE del estilo. No filtrarlas. El creador habla como habla, eso es auténtico."
+  },
+  
+  "tipos_de_video": {
+    "analisis": {
+      "nombre": "Video de análisis",
+      "descripcion": "Video con guion estructurado. El valor está en la tesis, argumentación y capacidad de articular opiniones impopulares con evidencia.",
+      "buscar": [
+        "Tesis controversial o contraintuitiva bien argumentada",
+        "Comparativa directa entre mecánicas de juegos",
+        "Crítica a prácticas de la industria con datos duros",
+        "Momento donde cambia de elogio a queja principal",
+        "Conclusión que admite hipocresía propia",
+        "Opinión polarizante sobre juego aclamado con evidencia",
+        "Concepto original acuñado (ej: dificultad orgánica vs inorgánica)",
+        "Contraste irónico entre expectativa vs realidad de un juego",
+        "Exposición de mecánica predatoria con frustración genuina"
+      ],
+      "ignorar": [
+        "Reacciones de gameplay sin argumento",
+        "Autoflagelación por errores en partida",
+        "Tensión sin comentario analítico",
+        "Descripciones técnicas sin conclusión"
+      ],
+      "nota_razon": "Describe el ARGUMENTO o TESIS, no la emoción. ¿Qué concepto acuña? ¿Qué contraste usa? ¿Por qué genera debate?"
+    },
+    
+    "gameplay": {
+      "nombre": "Video de gameplay",
+      "descripcion": "Partida grabada con comentario en tiempo real. El valor está en reacciones espontáneas y humor orgánico de la partida.",
+      "buscar": [
+        "Reacción espontánea a evento inesperado",
+        "Autoflagelación escalada tras error",
+        "Minimización cómica de situación caótica",
+        "Repetición en loop en tensión máxima",
+        "Micro-historia: setup → evento → remate <20s",
+        "Digresión personal absurda mid-gameplay",
+        "Frase incompleta cuando situación supera al creador",
+        "Grito de terror genuino ante screamer",
+        "Montaña rusa de ego: alardear → fail inmediato",
+        "Insultos religiosos al monstruo persiguiéndolo",
+        "Frustración cómica en puzzle simple",
+        "Cambio bipolar hacia enemigos: cariño → insultos",
+        "Rage genuino sobre diseño/cámara de juegos clásicos",
+        "Spanglish cómico ('cosine es cocina')",
+        "Caída de ego en shooter: presumir aim → fallar → insultarse",
+        "Soluciones brutales ignorando lógica del juego",
+        "Muerte anticlimatica segundos después de celebrar supervivencia",
+        "Comparación descubriendo que juego es clon ('es Slenderman')"
+      ],
+      "ignorar": [
+        "Gameplay tranquilo sin voz ni reacción",
+        "Explicación de mecánica sin emoción",
+        "Fragmento que requiere contexto",
+        "Silencios largos resolviendo puzzle sin remate",
+        "Paseos por mapa sin comentarios ingeniosos"
+      ],
+      "nota_razon": "Describe la REACCIÓN EMOCIONAL y el PATRÓN DE HUMOR concreto (autoflagelación, loop, ego destruido). NO inventes análisis que no existe."
+    },
+    
+    "directo": {
+      "nombre": "Stream en vivo",
+      "descripcion": "Emisión en directo sin guion. Más dead air, más caos, más interacción con chat. Momentos breves e impredecibles. Valor en autenticidad radical.",
+      "buscar": [
+        "Explosión emocional súbita — corta y contundente",
+        "Frase aislada que funciona sola sin contexto",
+        "Momento de conexión directa con chat",
+        "Reacción a algo inesperado del juego o directo",
+        "Autoflagelación tras muerte/fallo",
+        "Digresión personal orgánica",
+        "Loop de frase en tensión máxima",
+        "Decisión de dropear juego tras llegar al límite",
+        "Quejas reiterativas que culminan en frustración extrema",
+        "Transición absurda: gritar → saludar viewer con normalidad",
+        "Spanglish mal pronunciado ('was a mistake', 'is a mystery')",
+        "Traiciones de audiencia con bits justo después de superar reto",
+        "Hiper-fijación en detalles gráficos ignorando peligro",
+        "Celebración de hito del canal a altas horas con fatiga visible"
+      ],
+      "ignorar": [
+        "Segmentos con >8s silencio sin reacción",
+        "Explicaciones largas sin payoff emocional",
+        "Conversación con chat sin reacción visible/audible",
+        "Transiciones entre partidas o espera"
+      ],
+      "nota_razon": "El clip de directo vale por AUTENTICIDAD, no estructura. ¿Qué hace que el momento sea genuino e irrepetible? Evita sobreanalizarlo."
+    }
+  }
+}
